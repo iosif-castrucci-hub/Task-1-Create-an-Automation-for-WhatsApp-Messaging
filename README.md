@@ -37,7 +37,7 @@ This ensures **fast response times**, **better lead tracking**, and **reduced ma
 ---
 
 ## 📊 Workflow Diagram  
-![Workflow](assets/workflow.png)  
+![Workflow]([assets/workflow.png](https://github.com/iosif-castrucci-hub/Task-1-Create-an-Automation-for-WhatsApp-Messaging/blob/main/whatsapp-lead-automation/assets/workflow.png))  
 
 ---
 
